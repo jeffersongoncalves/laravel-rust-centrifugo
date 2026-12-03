@@ -2,6 +2,10 @@
 
 # Laravel Rust Centrifugo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-centrifugo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-centrifugo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-centrifugo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-centrifugo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-centrifugo?style=flat-square)](LICENSE.md)
+
 [Centrifugo](https://centrifugal.dev) client for [Laravel for Rust](https://laravel.com/rust). It broadcasts events through the server HTTP API and signs the HS256 connection and subscription JWTs your browser client needs. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-centrifugo](https://github.com/jeffersongoncalves/laravel-centrifugo). Laravel for Rust's broadcasting only ships Reverb and Log connections, so this is a standalone service rather than a broadcast driver.
