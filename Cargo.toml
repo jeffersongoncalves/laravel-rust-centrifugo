@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-centrifugo"
+name = "jeffersongoncalves-laravel-rust-centrifugo"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Centrifugo client for Laravel for Rust: server API broadcasts and
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-centrifugo"
 keywords = ["laravel", "centrifugo", "websockets", "realtime", "broadcasting"]
+
+[lib]
+name = "laravel_rust_centrifugo"
 
 [dependencies]
 base64 = "0.23.1"
