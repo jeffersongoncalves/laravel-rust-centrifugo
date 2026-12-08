@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-centrifugo](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-centrifugo = { git = "https://github.com/jeffersongoncalves/laravel-rust-centrifugo" }
+laravel-rust-centrifugo = "0.2"
 ```
 
 ```rust
